@@ -1,0 +1,789 @@
+/* ===========================================
+   GOOGLE FONT
+=========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================================
+   RESET
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+    color:#fff;
+    min-height:100vh;
+    line-height:1.6;
+}
+
+/* ===========================================
+   SCROLLBAR
+=========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#3b82f6;
+    border-radius:20px;
+}
+
+/* ===========================================
+   LINKS
+=========================================== */
+
+a{
+    text-decoration:none;
+    color:white;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ===========================================
+   SKIP LINK
+=========================================== */
+
+.skip-link{
+    position:absolute;
+    left:-9999px;
+    top:20px;
+    background:#ffffff;
+    color:#000;
+    padding:10px 18px;
+    border-radius:8px;
+    z-index:9999;
+}
+
+.skip-link:focus{
+    left:20px;
+}
+
+/* ===========================================
+   HEADER
+=========================================== */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.08);
+    border-bottom:1px solid rgba(255,255,255,.15);
+    z-index:1000;
+}
+
+.logo h1{
+    font-size:28px;
+    color:#ffffff;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a:focus{
+    color:#38bdf8;
+}
+
+/* ===========================================
+   HERO SECTION
+=========================================== */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    padding:80px 8%;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h2{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.hero-text h1{
+    font-size:58px;
+    margin-bottom:15px;
+}
+
+.hero-text h3{
+    font-size:28px;
+    color:#cbd5e1;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    max-width:600px;
+    margin-bottom:30px;
+    color:#e2e8f0;
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:340px;
+    height:340px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #38bdf8;
+    box-shadow:0 0 40px rgba(56,189,248,.5);
+}
+
+/* ===========================================
+   BUTTONS
+=========================================== */
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#2563eb;
+    padding:14px 30px;
+    border-radius:10px;
+    transition:.3s;
+    font-weight:600;
+    display:inline-block;
+}
+
+.btn:hover{
+    background:#38bdf8;
+    transform:translateY(-4px);
+}
+
+.btn-secondary{
+    background:transparent;
+    border:2px solid white;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:#000;
+}
+
+/* ===========================================
+   SOCIAL ICONS
+=========================================== */
+
+.social-icons{
+    display:flex;
+    gap:20px;
+}
+
+.social-icons a{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,.15);
+    transition:.3s;
+    font-size:22px;
+}
+
+.social-icons a:hover{
+    background:#38bdf8;
+    transform:scale(1.1);
+}
+
+/* ===========================================
+   SECTION
+=========================================== */
+
+section{
+    padding:70px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:45px;
+}
+
+/* ===========================================
+   GLASS CARD
+=========================================== */
+
+.about-preview,
+.skills,
+.stats,
+.projects-preview,
+.testimonial,
+.contact-cta{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border-radius:20px;
+    margin:40px 8%;
+    box-shadow:0 8px 30px rgba(0,0,0,.25);
+}
+
+.about-preview p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.about-preview .btn{
+    display:block;
+    width:180px;
+    margin:auto;
+}
+
+/* ===========================================
+   SKILLS SECTION
+=========================================== */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:rgba(255,255,255,0.12);
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s ease;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.skill-card h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.skill-card progress{
+    width:100%;
+    height:12px;
+    border-radius:10px;
+}
+
+.skill-card progress::-webkit-progress-bar{
+    background:#d1d5db;
+    border-radius:10px;
+}
+
+.skill-card progress::-webkit-progress-value{
+    background:#38bdf8;
+    border-radius:10px;
+}
+
+.skill-card p{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+/* ===========================================
+   STATISTICS
+=========================================== */
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.stat-card{
+    background:rgba(255,255,255,0.12);
+    padding:35px;
+    text-align:center;
+    border-radius:18px;
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:scale(1.05);
+}
+
+.stat-card h3{
+    font-size:42px;
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    font-size:18px;
+}
+
+/* ===========================================
+   PROJECTS
+=========================================== */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.project-card{
+    background:rgba(255,255,255,.12);
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-card h3{
+    padding:20px 20px 10px;
+    color:#38bdf8;
+}
+
+.project-card p{
+    padding:0 20px 20px;
+}
+
+.project-card .btn{
+    margin:0 20px 20px;
+}
+
+/* ===========================================
+   TESTIMONIAL
+=========================================== */
+
+.testimonial{
+    text-align:center;
+}
+
+.testimonial blockquote{
+    font-size:24px;
+    font-style:italic;
+    color:#f8fafc;
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.testimonial p{
+    margin-top:25px;
+    font-size:18px;
+    color:#38bdf8;
+}
+
+/* ===========================================
+   CONTACT SECTION
+=========================================== */
+
+.contact-cta{
+    text-align:center;
+}
+
+.contact-cta p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+    color:#e5e7eb;
+}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+footer{
+    margin-top:60px;
+    padding:40px 8%;
+    background:#0f172a;
+    text-align:center;
+}
+
+footer p{
+    margin-bottom:20px;
+    color:#cbd5e1;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.footer-links a{
+    transition:.3s;
+    font-weight:500;
+}
+
+.footer-links a:hover{
+    color:#38bdf8;
+}
+
+/* ===========================================
+   BACK TO TOP BUTTON
+=========================================== */
+
+#topBtn{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    display:none;
+    transition:.3s;
+    z-index:999;
+}
+
+#topBtn:hover{
+    background:#38bdf8;
+    transform:scale(1.1);
+}
+
+/* ===========================================
+   FORM STYLING
+=========================================== */
+
+form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+label{
+    font-weight:600;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+input:focus,
+textarea:focus{
+    border:2px solid #38bdf8;
+}
+
+button[type="submit"]{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button[type="submit"]:hover{
+    background:#38bdf8;
+}
+
+/* ===========================================
+   ANIMATIONS
+=========================================== */
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero,
+.about-preview,
+.skills,
+.stats,
+.projects-preview,
+.testimonial,
+.contact-cta{
+    animation:fadeInUp 1s ease;
+}
+
+/* ===========================================
+   IMAGE HOVER EFFECT
+=========================================== */
+
+.hero-image img,
+.project-card img{
+    transition:0.4s ease;
+}
+
+.hero-image img:hover{
+    transform:scale(1.05);
+}
+
+.project-card img:hover{
+    transform:scale(1.08);
+}
+
+/* ===========================================
+   ACCESSIBILITY
+=========================================== */
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus{
+    outline:3px solid #38bdf8;
+    outline-offset:3px;
+}
+
+::selection{
+    background:#38bdf8;
+    color:white;
+}
+
+/* ===========================================
+   TABLET
+=========================================== */
+
+@media(max-width:992px){
+
+.header{
+    flex-direction:column;
+    gap:20px;
+}
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:46px;
+}
+
+.hero-text h3{
+    font-size:24px;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.social-icons{
+    justify-content:center;
+}
+
+.hero-image img{
+    width:280px;
+    height:280px;
+}
+
+}
+
+/* ===========================================
+   MOBILE
+=========================================== */
+
+@media(max-width:768px){
+
+.header{
+    padding:20px;
+}
+
+.nav-links{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+}
+
+.hero{
+    padding:50px 20px;
+}
+
+.hero-text h1{
+    font-size:34px;
+}
+
+.hero-text h3{
+    font-size:20px;
+}
+
+.hero-buttons{
+    flex-direction:column;
+    align-items:center;
+}
+
+.btn{
+    width:220px;
+    text-align:center;
+}
+
+.skills-grid,
+.project-grid,
+.stats-container{
+    grid-template-columns:1fr;
+}
+
+.about-preview,
+.skills,
+.stats,
+.projects-preview,
+.testimonial,
+.contact-cta{
+    margin:25px 15px;
+}
+
+section{
+    padding:50px 20px;
+}
+
+footer{
+    padding:30px 20px;
+}
+
+}
+
+/* ===========================================
+   SMALL MOBILE
+=========================================== */
+
+@media(max-width:480px){
+
+.logo h1{
+    font-size:24px;
+}
+
+.hero-text h1{
+    font-size:28px;
+}
+
+.hero-text h3{
+    font-size:18px;
+}
+
+.hero-image img{
+    width:220px;
+    height:220px;
+}
+
+section h2{
+    font-size:28px;
+}
+
+.project-card img{
+    height:180px;
+}
+
+.footer-links{
+    flex-direction:column;
+    gap:12px;
+}
+
+}
+
+/* ===========================================
+   DARK MODE SUPPORT
+=========================================== */
+
+body.dark-mode{
+    background:#0b1120;
+    color:#ffffff;
+}
+
+body.dark-mode .header{
+    background:rgba(0,0,0,0.6);
+}
+
+body.dark-mode .about-preview,
+body.dark-mode .skills,
+body.dark-mode .stats,
+body.dark-mode .projects-preview,
+body.dark-mode .testimonial,
+body.dark-mode .contact-cta{
+    background:rgba(255,255,255,0.06);
+}
+
+body.dark-mode footer{
+    background:#020617;
+}
+
+/* ===========================================
+   UTILITY CLASSES
+=========================================== */
+
+.text-center{
+    text-align:center;
+}
+
+.mt-1{margin-top:10px;}
+.mt-2{margin-top:20px;}
+.mt-3{margin-top:30px;}
+.mt-4{margin-top:40px;}
+
+.mb-1{margin-bottom:10px;}
+.mb-2{margin-bottom:20px;}
+.mb-3{margin-bottom:30px;}
+.mb-4{margin-bottom:40px;}
+
+.hidden{
+    display:none;
+}
+
+/* ===========================================
+   END OF STYLE.CSS
+=========================================== */
