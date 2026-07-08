@@ -758,9 +758,6 @@ body.dark-mode .contact-cta{
     background:rgba(255,255,255,0.06);
 }
 
-body.dark-mode footer{
-    background:#020617;
-}
 
 /* ===========================================
    UTILITY CLASSES
@@ -1178,6 +1175,18 @@ animation:bgAnimation 12s infinite;
 0%{background-position:0% 50%;}
 50%{background-position:100% 50%;}
 100%{background-position:0% 50%;}
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:#ffffff;
+    min-height:100vh;
+    line-height:1.6;
+}
+.hero{
+    background:linear-gradient(135deg,#2563eb,#3b82f6,#60a5fa);
+    border-radius:20px;
+    padding:80px 8%;
 }
 
 /* ===========================================
