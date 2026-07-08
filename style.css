@@ -784,6 +784,402 @@ body.dark-mode footer{
     display:none;
 }
 
+/*==============================
+  CSS VARIABLES
+===============================*/
+
+:root{
+    --primary:#2563eb;
+    --secondary:#38bdf8;
+    --success:#10b981;
+    --danger:#ef4444;
+
+    --background:#0f172a;
+    --card-bg:rgba(255,255,255,0.08);
+    --text:#ffffff;
+
+    --shadow:0 15px 40px rgba(0,0,0,.25);
+    --radius:20px;
+}
+
+body{
+    background:linear-gradient(-45deg,#0f172a,#1e3a8a,#2563eb,#38bdf8);
+    background-size:400% 400%;
+    animation:gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.glass-card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:var(--shadow);
+
+border-radius:var(--radius);
+
+padding:25px;
+
+transition:.4s;
+
+}
+
+.glass-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.hero-image img{
+
+animation:floatImage 4s ease-in-out infinite;
+
+}
+
+@keyframes floatImage{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-18px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+.nav-links a{
+
+position:relative;
+
+}
+
+.nav-links a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:-6px;
+
+width:0;
+
+height:3px;
+
+background:#38bdf8;
+
+transition:.4s;
+
+}
+
+.nav-links a:hover::after{
+
+width:100%;
+
+}
+
+.project-card{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.project-card::before{
+
+content:"View Project";
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.75);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:24px;
+
+opacity:0;
+
+transition:.4s;
+
+}
+
+.project-card:hover::before{
+
+opacity:1;
+
+}
+
+.btn{
+
+background:linear-gradient(45deg,#2563eb,#38bdf8);
+
+background-size:200%;
+
+transition:.5s;
+
+}
+
+.btn:hover{
+
+background-position:right center;
+
+}
+
+.hero h1{
+
+text-shadow:
+
+0 0 10px #38bdf8,
+
+0 0 20px #38bdf8,
+
+0 0 40px #2563eb;
+
+}
+
+.fade-section{
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1s;
+
+}
+
+.fade-section.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+.progress-bar{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:0;
+
+height:5px;
+
+background:#38bdf8;
+
+z-index:9999;
+
+}
+
+.btn:hover{
+
+transform:
+
+translateY(-5px)
+
+rotateX(10deg);
+
+box-shadow:
+
+0 15px 30px rgba(0,0,0,.3);
+
+}
+
+.project-card{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.project-card::after{
+
+content:"";
+
+position:absolute;
+
+top:-100%;
+
+left:-100%;
+
+width:200%;
+
+height:200%;
+
+background:linear-gradient(
+
+120deg,
+
+transparent,
+
+rgba(255,255,255,.4),
+
+transparent
+
+);
+
+transform:rotate(30deg);
+
+transition:.8s;
+
+}
+
+.project-card:hover::after{
+
+top:100%;
+
+left:100%;
+
+}
+
+body{
+
+transition:
+
+background .6s,
+
+color .6s;
+
+}
+
+section h2{
+
+position:relative;
+
+display:inline-block;
+
+}
+
+section h2::after{
+
+content:"";
+
+width:60%;
+
+height:4px;
+
+background:#38bdf8;
+
+position:absolute;
+
+left:20%;
+
+bottom:-10px;
+
+border-radius:10px;
+
+}
+
+.skill-card,
+.project-card,
+.stat-card{
+
+transition:
+
+transform .4s,
+
+box-shadow .4s;
+
+}
+
+.skill-card:hover,
+.project-card:hover,
+.stat-card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+.wave{
+    display:inline-block;
+    animation:wave 2s infinite;
+}
+
+@keyframes wave{
+0%{transform:rotate(0deg);}
+20%{transform:rotate(20deg);}
+40%{transform:rotate(-10deg);}
+60%{transform:rotate(20deg);}
+80%{transform:rotate(-5deg);}
+100%{transform:rotate(0deg);}
+}
+
+.hero-text h1{
+    color:white;
+    text-shadow:
+    0 0 10px #38bdf8,
+    0 0 20px #38bdf8,
+    0 0 40px #2563eb;
+}
+
+.hero-image img{
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-20px);
+}
+}
+
+body{
+background:linear-gradient(-45deg,#0f172a,#1d4ed8,#2563eb,#38bdf8);
+background-size:400% 400%;
+animation:bgAnimation 12s infinite;
+}
+
+@keyframes bgAnimation{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
 /* ===========================================
    END OF STYLE.CSS
 =========================================== */
