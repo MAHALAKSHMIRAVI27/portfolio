@@ -5,7 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mahalakshmi R | Full Stack Web Developer</title>
+    <h4>Hello 👋 I'm</h4>
+
+<h1>Mahalakshmi R</h1>
+
+<h3>Full Stack Web Developer & AI Enthusiast</h3>
 
     <meta name="description"
         content="Portfolio of Mahalakshmi R, Full Stack Web Developer and AI Enthusiast.">
@@ -33,9 +37,16 @@
 
 <body>
 
-<!-- Skip Link -->
-<a href="#main-content" class="skip-link">Skip to Main Content</a>
+<!-- Loader -->
+<div class="loader"></div>
 
+<!-- Progress Bar -->
+<div class="progress-bar"></div>
+
+<!-- Skip Link -->
+<a href="#main-content" class="skip-link">
+    Skip to Main Content
+</a>
 <!-- ================= HEADER ================= -->
 
 <header class="header">
@@ -64,6 +75,10 @@
 
     </nav>
 
+    <button id="theme-toggle" class="theme-btn">
+🌙
+</button>
+
 </header>
 
 <!-- ================= MAIN ================= -->
@@ -75,6 +90,8 @@
 <section class="hero">
 
 <div class="hero-text">
+
+<h4>Hello 👋 I'm</h4>
 
 <h1>Mahalakshmi R</h1>
 
@@ -93,7 +110,7 @@ modern web applications and AI-powered solutions.
 View Projects
 </a>
 
-<a href="C:\Users\Nilesh\Downloads\Mahalakshmi_Resume.pdf"
+<a href="Mahalakshmi_Resume.pdf"
 download
 class="btn btn-secondary">
 Download Resume
@@ -103,21 +120,23 @@ Download Resume
 
 <div class="social-icons">
 
-<a href="#" aria-label="GitHub">
+<a href="https://github.com/MAHALAKSHMIRAVI27"
+target="_blank">
 
 <i class="fab fa-github"></i>
 
 </a>
 
-<a href="#" aria-label="LinkedIn">
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
+target="_blank">
 
 <i class="fab fa-linkedin"></i>
 
 </a>
 
-<a href="#" aria-label="Instagram">
+<a href="mailto:yourmail@gmail.com">
 
-<i class="fab fa-instagram"></i>
+<i class="fas fa-envelope"></i>
 
 </a>
 
@@ -129,10 +148,8 @@ Download Resume
 
 <img
 src="https://images.pexels.com/photos/27086757/pexels-photo-27086757.jpeg"
-alt="Portrait of Mahalakshmi R"
-width="350"
-height="350">
-
+alt="Mahalakshmi R"
+loading="lazy">
 </div>
 
 </section>
@@ -229,7 +246,7 @@ Read More
 <p>80%</p>
 
 </div>
-<div class="progress-bar"></div>
+
 </div>
 
 </section>
@@ -392,11 +409,17 @@ All Rights Reserved.
 
 <div class="footer-links">
 
-<a href="#">GitHub</a>
+<a href="https://github.com/MAHALAKSHMIRAVI27" target="_blank">
+GitHub
+</a>
 
-<a href="#">LinkedIn</a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank">
+LinkedIn
+</a>
 
-<a href="#">Email</a>
+<a href="mailto:yourmail@gmail.com">
+Email
+</a>
 
 </div>
 
@@ -416,6 +439,17 @@ aria-label="Back to Top">
 <!-- JavaScript -->
 
 <script src="script.js"></script>
+
+<script>
+window.addEventListener("load",function(){
+    const loader=document.querySelector(".loader");
+    if(loader){
+        loader.classList.add("hidden");
+    }
+});
+</script>
+
+</body>
 
 </body>
 
